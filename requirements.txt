@@ -1,0 +1,21 @@
+# 🧠 Memory Manager Skill - Python 依赖
+# 最低要求: Python 3.8+
+
+# 核心依赖
+python-dateutil>=2.8.2
+PyYAML>=6.0
+markdown>=3.4.0  # 用于记忆归档和格式化
+numpy>=1.21.0  # 用于相似度计算
+scikit-learn>=1.0.0  # 可选: 用于高级语义分析
+
+# 开发依赖 (可选)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.910
+
+# OpenClaw 集成 (如果作为OpenClaw Skill使用)
+# openclaw-sdk>=2026.2.0  # 可选
+
+# 注意: 本Skill设计为轻量级，大部分功能使用标准库
+# 只有高级功能需要额外依赖

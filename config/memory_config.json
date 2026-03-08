@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "config_updated": "2026-03-07T10:30:00+08:00",
+  
+  "memory_system": {
+    "root_directory": "memory",
+    "auto_create_dirs": true,
+    "backup_enabled": true,
+    "backup_retention_days": 30
+  },
+  
+  "startup_loading": {
+    "max_files": 10,
+    "recent_days": 7,
+    "load_summaries": true,
+    "load_system_memories": true,
+    "load_core_memory": true,
+    "prefer_recent": true
+  },
+  
+  "runtime_retrieval": {
+    "max_results": 5,
+    "relevance_threshold": 0.3,
+    "semantic_search_enabled": true,
+    "keyword_search_enabled": true,
+    "context_window": 3,
+    "cache_enabled": true,
+    "cache_ttl_seconds": 300
+  },
+  
+  "auto_archiving": {
+    "daily_enabled": true,
+    "weekly_enabled": true,
+    "weekly_trigger_day": "sunday",
+    "weekly_trigger_time": "23:59",
+    "monthly_enabled": true,
+    "monthly_trigger_day": 1,
+    "monthly_trigger_time": "00:00",
+    "annual_enabled": true,
+    "annual_trigger_date": "01-01",
+    "annual_trigger_time": "00:00",
+    "compression_enabled": true,
+    "compression_ratio_target": 0.5
+  },
+  
+  "indexing": {
+    "auto_update": true,
+    "update_on_change": true,
+    "update_interval_hours": 1,
+    "index_strategy": "hybrid",
+    "keyword_extraction": {
+      "max_keywords_per_file": 10,
+      "min_keyword_length": 2,
+      "stop_words": ["的", "了", "在", "是", "我", "有", "和", "就", "不", "人", "都", "一", "一个", "上", "也", "很", "到", "说", "要", "去", "你", "会", "着", "没有", "看", "好", "自己", "这"]
+    }
+  },
+  
+  "templates": {
+    "daily_template": "templates/daily_work_template.md",
+    "weekly_template": "templates/weekly_summary_template.md",
+    "monthly_template": "templates/monthly_review_template.md",
+    "annual_template": "templates/annual_review_template.md",
+    "auto_apply_templates": true
+  },
+  
+  "security": {
+    "encrypt_personal_memories": false,
+    "access_control_enabled": true,
+    "personal_memory_password": "",
+    "backup_encryption": false
+  },
+  
+  "monitoring": {
+    "health_check_interval_minutes": 60,
+    "log_level": "INFO",  
+    "log_file": "logs/memory_manager.log",
+    "metrics_enabled": true,
+    "alert_on_failure": true
+  },
+  
+  "integration": {
+    "agents_md_integration": true,
+    "heartbeat_md_integration": true,
+    "openclaw_integration": true,
+    "external_apis": []
+  },
+  
+  "performance": {
+    "max_memory_usage_mb": 100,
+    "max_file_size_kb": 1024,
+    "cache_size_mb": 10,
+    "parallel_processing": true,
+    "worker_threads": 2
+  },
+  
+  "categories": {
+    "project_keywords": ["Open-Gi-Oh！", "奇华幻相", "凤丹工作室", "进化机制", "记忆系统"],
+    "technology_keywords": ["Python", "JavaScript", "HTML", "CSS", "API", "数据库", "服务器", "网络"],
+    "skill_keywords": ["学习", "掌握", "技能", "能力", "经验", "知识"],
+    "problem_keywords": ["问题", "错误", "故障", "修复", "解决", "调试", "优化"]
+  },
+  
+  "aliases": {
+    "进化": ["进化机制", "evolution", "行为优化", "AI进化"],
+    "记忆": ["记忆系统", "memory", "回忆", "加载", "检索"],
+    "Open-Gi-Oh": ["Open-Gi-Oh！", "游戏王", "卡牌对战", "Agent游戏", "AI游戏"],
+    "奇华幻相": ["奇华幻相", "游戏项目", "数值平衡", "效果系统"],
+    "Skill": ["Skill Creator", "技能开发", "技能学习", "技能制作"],
+    "凤丹": ["凤丹", "系统暴君", "Feng Dan", "凤丹工作室"]
+  }
+}
