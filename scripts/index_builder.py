@@ -56,7 +56,7 @@ class IndexBuilder:
             "retrieval_config": {
                 "max_results": 5,
                 "relevance_threshold": 0.3,
-                "prefer_recent": true,
+                "prefer_recent": True,
                 "context_window": 3
             }
         }
